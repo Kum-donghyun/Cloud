@@ -11,7 +11,7 @@ function App() {
     console.log('sendToServer', data);
     
     // front 데이터를 서버로 전송
-    axios.post('http://localhost:3000/getData', { data: data })
+    axios.post('/myweb/getData', { data: data })
     .then((res) => {
       console.log('서버에서 응답옴', res.data);
       setObj(res.data); 
